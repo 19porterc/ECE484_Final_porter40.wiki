@@ -4,10 +4,10 @@ Component: Servo Motors and Solenoids
 
 Proposal for Servo Motor/Solenoid Use:
 
-Introduction:\n
+Introduction:
 A key feature in any pinball machine is the integration of moving parts with gameplay. These parts keep the game interesting and provide a challenge for the player. Our group has decided to use both servo motors and solenoids to incorporate moving parts into the gameplay. I will be responsible for implementing the servos and solenoids into these components of the game. Some features listed below will be incorporated with other team member's work.
-\n
-Features and Implementation:\n
+
+Features and Implementation:
 Goalie: A servo will be used to move the goalie left and right to block the ball's path. The goalie's movements will either be randomly timed or incorporated with an IR remote for two player gameplay.
 
 Bumpers: Bumpers will be implemented using solenoids that will launch the ball when hit. A vibration sensor will be incorporated into this feature to tell the solenoid when to move and add points to the score.
